@@ -15,3 +15,7 @@
 `view lab <course> <lab>`
 
 `assign user course <email> <course>`
+
+`assign user lab <email> <course> <lab>`
+
+`notify <email> <message>`

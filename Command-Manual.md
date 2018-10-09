@@ -8,3 +8,9 @@
 
 `login <user>`
 
+`view user <email>`
+
+`view course <course>`
+
+'view lab <course> <lab>`
+

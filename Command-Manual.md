@@ -12,5 +12,6 @@
 
 `view course <course>`
 
-'view lab <course> <lab>`
+`view lab <course> <lab>`
 
+`assign user course <email> <course>`

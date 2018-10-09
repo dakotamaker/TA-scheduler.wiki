@@ -1,4 +1,4 @@
-`create user **<email>**`
+`create user `**`<email>`**
 
 `delete user **<email>**`
 
